@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+</head>
+<body>
+    <!--count char inside a paragraph-->
+    <p>Hii This is Paragraph tag</p>
+    <button>Click Me</button>
+  <script src="/JS/jquery-3.7.1.min.js"></script>  
+  <script>
+$(document).ready(function(){
+$("button").click(function(){
+    var res=$("p").text().length
+   alert("Total number of character is " + res)
+})
+})
+  </script>
+</body>
+</html>

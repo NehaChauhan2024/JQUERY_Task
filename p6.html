@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+</head>
+<body>
+    <!--show text of a paragraph in a alert-->
+    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Tenetur exercitationem deserunt quasi assumenda in saepe sapiente, dicta nihil illo dolorum iure molestias omnis ipsum? Fugiat blanditiis iure natus quisquam. Ducimus!</p>
+    <button>Show Text</button>
+  <script src="/JS/jquery-3.7.1.min.js"></script>  
+<script>
+    $(document).ready(function(){
+        $("button").click(function(){
+            var res=$("p").text()
+            alert(res)
+        })
+    })
+</script>
+</body>
+</html>

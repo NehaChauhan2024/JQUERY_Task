@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+</head>
+<body>
+    <p>Lorem Ipsum Dolor Sit Amet consectetur adipisicing elit. Non voluptatibus ad quasi accusamus maiores mollitia error laudantium, sit, commodi distinctio expedita dolore magni? Pariatur repellendus nesciunt obcaecati repellat, in id.</p>
+    <button>Click Me</button>
+   <script src="/JS/jquery-3.7.1.min.js"></script> 
+   <script>
+$(document).ready(function(){
+    $("button").click(function(){
+        var res=$("p").text()
+        $("p").text(res.toLocaleLowerCase());
+    })
+})
+   </script>
+</body>
+</html>

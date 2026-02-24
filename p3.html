@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+</head>
+<body>
+    <!---Copy value from one textbox to another-->
+    <input type="text" value="first" id="ip1">
+    <input type="text" value="second" id="ip2">
+    <button>Copy</button>
+   <script src="/JS/jquery-3.7.1.min.js"></script> 
+   <script>
+    $(document).ready(function(){
+        $("button").click(function(){
+        $("#ip1").val("second")
+        $("#ip2").val("first")
+        })
+    })
+   </script>
+</body>
+</html>

@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <link rel="stylesheet" href="/CSS/bootstrap.min.css">
+</head>
+<body>
+    <!--29 -->
+    <button>Click here</button>
+    <div class="bg-danger , text-warning, mx-50%, mt-2 w-50%  ">This is a Div</div>
+   <script src="/JS/jquery-3.7.1.min.js"></script>
+
+   <!--30 when an input box get focused change its background color to light yellow-->
+   <input type="text" class="mt-5">
+   <script>
+$(document).ready(function(){
+    $("button").click(function(){
+$("button").hover(). css({"background":"red","color":"white","font-size":"30px"})
+    }) 
+    //28 change multiple properties(color,padding,border,) at once using css({})
+$("div").click(function(){
+    $("div").css({background:"yellow",color:"green",fontSize:"25px",border:"5px solid green"})
+})
+ $(document).ready(function(){
+        $("input").focus(function(){
+        $("input").css({"background":"yellow","border":"5px solid green"})
+        })
+    })
+})
+   </script> 
+</body>
+</html>

@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <!--check if a input is empty then show a warning msg-->
+    <input type="text">
+    <button>Submit</button>
+    <p id="para"></p>
+    <script src="/JS/jquery-3.7.1.min.js"></script>
+    <script>
+        $(document).ready(function(){
+         $("button").click(function(){
+            var res=$("input").val().trim()
+            if(res==""){
+                $("#para").text("please enter a value").css("color","red")
+            }
+            else
+            {
+                $("#para").text("Form submitted").css("color","green")
+            }
+         })
+        })
+    </script>
+</body>
+</html>
